@@ -1,0 +1,344 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    background-color: var(--neutral-silver);
+}
+
+.logo {
+    margin-left: 105px;
+    margin-right: 167.51px;
+}
+
+.nav-list {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+
+
+.nav-item:first-child {
+    color: var(--text-gray-900);
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.nav-item:not(:first-child) .nav-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+
+
+.nav-buttons {
+    display: flex;
+    gap: 14px;
+    padding: 22px 120px 22px 126px;
+}
+
+.login-btn,
+.signup-btn {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.login-btn {
+    border-radius: 6px;
+    background: var(--neutral-silver);
+    color: var(--brand-primary);
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+}
+
+
+.signup-btn {
+    background-color: var(--brand-primary);
+    color: var(--default-white);
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+.main-container1 {
+    background-color: var(--neutral-silver);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.info-main {
+    margin: 165px 104px 165px 144px;
+
+
+}
+
+.main-h1 {
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 76px;
+    color: var(--neutral-d_grey);
+
+}
+
+.main-h1 span {
+    display: block;
+    color: var(--brand-primary);
+}
+
+.parag1 {
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--neutral-grey);
+    margin-top: 16px;
+
+}
+
+.info-btn {
+
+    width: 128px;
+    height: 52px;
+    padding: 14px 32px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    gap: 10px;
+    background-color: var(--brand-primary);
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 32px;
+}
+
+.main-img {
+    margin: 96px 144px 96px 0;
+}
+
+
+.main-container2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.h2-parag {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-h2 {
+    font-family: "Inter", semi bold;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+    color: var(--neutral-d_grey);
+}
+
+.parag2 {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 136px;
+    padding: 25px;
+}
+
+.logos img {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    display: block;
+}
+
+.community-container {
+    background-color: ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 40px;
+    gap: 8px;
+}
+
+
+
+.community-title {
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+    color: var(--neutral-d_grey);
+    margin-bottom: 8px;
+}
+
+.community-subtitle {
+    .community-subtitle font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+
+
+.community-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 144px;
+    gap: 127.5px;
+    margin-bottom: 42px;
+}
+
+.community-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 32px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    text-align: center;
+    flex: 1 1 250px;
+    max-width: 299px;
+}
+
+.card-title {
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 36px;
+    text-align: center;
+    color: var(--neutral-d_grey);
+}
+
+.card-text {
+
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    color: var(--neutral-grey);
+}
+
+
+.community-cards img {
+    width: 65px;
+    height: 56px;
+    margin: 0 auto;
+}
+
+.article-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.article-image {
+    padding: 0 49px 0 144px;
+    flex-shrink: 0;
+}
+
+.article-image img {
+    display: block;
+    width: 442px;
+    height: 433px;
+    object-fit: cover;
+}
+
+.article-content {
+    gap: 32px;
+    padding: 0px 144px 82.5px 0;
+}
+
+.article-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    font-style: normal;
+    color: var(--neutral-d_grey);
+    margin-bottom: 16px;
+    width: 601px;
+    height: 88px;
+}
+
+.article-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    font-style: normal;
+    color: var(--neutral-grey);
+    margin-bottom: 32px;
+    width: 601px;
+    height: 80px;
+}
+
+.article-btn {
+    padding: 14px 32px;
+    border-radius: 4px;
+    border: none;
+    background-color: var(--brand-primary);
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
